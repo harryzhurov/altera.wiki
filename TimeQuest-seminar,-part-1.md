@@ -6,7 +6,7 @@
 * Setup/Hold Relationships
 * Setup Analysis
 ```
-   Data Arrival Time  = Launch Edge + Longest t CLK + tCO + Longest tD
+   Data Arrival Time  = Launch Edge + Longest tCLK + tCO + Longest tD
    Clock Arrival Time = Latch Edge + Shortest tCLK
    Data Required Time = Clock Arrival Time – tSU – Clock Setup Uncertainty
    Clock Setup Slack  = Data Required Time – Data Arrival Time
