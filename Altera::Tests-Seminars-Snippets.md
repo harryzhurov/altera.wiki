@@ -1,1 +1,1 @@
-Welcome to the altera wiki!
+[[TimeQuest семинар]]
