@@ -10,6 +10,13 @@
 
 ## Литература
 
+#### Основные документы
+[Clock Setup and Hold Slack Explained](https://github.com/harryzhurov/altera/blob/master/tq/doc/Clock_Setup_and_Hold_Slack_Explained.pdf)  
+[TimeQuest_User_Guide](https://github.com/harryzhurov/altera/blob/master/tq/doc/TimeQuest_User_Guide.pdf)  
+[Understanding Recovery and Removal Analysis](https://github.com/harryzhurov/altera/blob/master/tq/doc/Understanding%20Recovery%20and%20Removal%20Analysis.pdf)  
+
+#### Примеры
+[TimeQuest for Dummies](https://github.com/harryzhurov/altera/blob/master/tq/doc/TimeQuest_for_dummies.pdf)
 
 
 
