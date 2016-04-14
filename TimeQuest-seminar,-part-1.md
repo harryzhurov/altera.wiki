@@ -79,4 +79,3 @@
 * Common clock pessimism (c. 128)
 
 
-### Примеры
