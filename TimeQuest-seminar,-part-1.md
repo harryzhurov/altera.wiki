@@ -19,7 +19,7 @@
    Clock Hold Slack   = Data Arrival Time – Data Required Time
 ```
 
-* Default relationships
+* Default relationships(p.35)
 * Команды, меняющие default relationships
 
 ### TimeQuest
